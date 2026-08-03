@@ -23,7 +23,7 @@ export const siteConfig = {
       name: "Student Mental Health Scoring System",
       description:
         "A full-stack mental health rating system that helps users keep track of their mental health and habits. Generates mental health ratings based on user-submitted habit data, and provides user-tailored visualizations.",
-      link: "https://github.com/bthomas279/health-rating-app",
+      link: "https://health-rating-app.vercel.app/login",
       skills: ["Node.js", "Python", "JavaScript", "Scikit-learn", "SQL", "Pandas", "NumPy", "REST APIs", "Normalization", "Matplotlib"],
     },
     {
