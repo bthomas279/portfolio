@@ -76,7 +76,7 @@ export const siteConfig = {
     },
     {
       school: "Amazon Web Services (AWS)",
-      degree: "Cloud Practitioner",
+      degree: " AWS Certified Cloud Practitioner",
       dateRange: "2026 - 2029",
       achievements: [
         "Topics: AWS Cloud Concepts, Core AWS Services, Security & Compliance, and Costs",
