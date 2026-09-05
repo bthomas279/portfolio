@@ -75,6 +75,14 @@ export const siteConfig = {
       ],
     },
     {
+      school: "Amazon Web Services (AWS)",
+      degree: "Cloud Practitioner",
+      dateRange: "2026 - 2029",
+      achievements: [
+        "Topics: AWS Cloud Concepts, Core AWS Services, Security & Compliance, and Costs",
+      ],
+    },
+    {
       school: "Coursera | DeepLearning.AI | Standford Online",
       degree: "Machine Learning Specialization",
       dateRange: "2025",
