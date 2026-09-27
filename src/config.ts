@@ -36,12 +36,12 @@ export const siteConfig = {
   ],
   experience: [
     {
-      company: "Terp Welcome Crew",
-      title: "Student Volunteer",
-      dateRange: "August 2025",
+      company: "CIB Mango Tree",
+      title: "Software Developer (Volunteer)",
+      dateRange: "August 2026 - Present",
       bullets: [
-        "Assisted new students and families with moving into their dorms.",
-        "Answered general knowledge questions about the move-in process.",
+        "Collaborate on an open-source interactive data analysis tool to help journalists detect bot patterns within social media datasets.",
+        "Developed a popup feature that allows users to view all posts in a dataset made by a specific account.",
       ],
     },
     {
