@@ -41,6 +41,7 @@ export const siteConfig = {
       dateRange: "August 2026 - Present",
       bullets: [
         "Collaborate on an open-source interactive data analysis tool to help journalists detect bot patterns within social media datasets.",
+        "Refactored Python backend storage paths to current naming and built automatic migration logic for all users."
         "Developed a popup feature that allows users to view all posts in a dataset made by a specific account.",
       ],
     },
